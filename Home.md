@@ -37,3 +37,20 @@ vertical movements of the head the blindfolded test
 subject could understand the basic shape of objects
 without touching them, and the basic nature of the
 obstacles.
+
+PROJECT “AWAAZ”-
+
+Developing an extremely low cost, non-movement restrictive plugin for hand
+movement to speech conversion
+
+Debargha Ganguly.
+
+Abstract— Project “AWAAZ” essentially uses a set of strategically (based on crypto graphical analysis of words) placed
+momentary tactile switches on a wearable system that sends characters or phrases to an Arduino board that processes the
+respective hand movement to form letters and words out of it. The Arduino board is programmed in such a way that it is capable
+of emulating an HID keyboard of the device that is attached. The letters are then sent to my app that converts the text to
+speech using standard android based text to speech conversion system that doesn’t require any internet connection through a
+third party word prediction software (reduces time by 32%). The system is designed to draw charge directly from the phone
+battery hence it doesn’t need any external power source, has a 100% accuracy rate and doesn’t have any limitations regarding
+connectivity. It also allows easy hand mobility with low finger stress, easily replaceable parts, and is developed inside a budget
+of 450 Rupees.
